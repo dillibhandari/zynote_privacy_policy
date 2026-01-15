@@ -4,7 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zynote - Privacy Policy</title>
-    <style>s
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Newsreader:wght@400;600;700&display=swap');
+
+        :root {
+            --ink: #1c232b;
+            --muted: #5c6773;
+            --paper: #fbfbfd;
+            --panel: #ffffff;
+            --accent: #0f766e;
+            --accent-2: #9f5aff;
+            --soft: #eef2f6;
+            --ring: rgba(15, 118, 110, 0.25);
+            --shadow-lg: 0 24px 60px rgba(11, 17, 23, 0.18);
+            --shadow-md: 0 14px 30px rgba(11, 17, 23, 0.12);
+        }
         * {
             margin: 0;
             padding: 0;
@@ -12,27 +26,33 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            line-height: 1.6;
-            color: #2c3e50;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'IBM Plex Sans', system-ui, sans-serif;
+            line-height: 1.65;
+            color: var(--ink);
+            background:
+                radial-gradient(1200px 700px at 15% -10%, rgba(15, 118, 110, 0.12), transparent 60%),
+                radial-gradient(900px 500px at 100% 10%, rgba(159, 90, 255, 0.12), transparent 55%),
+                linear-gradient(180deg, #f4f7fb 0%, #f0f4f8 100%);
             min-height: 100vh;
-            padding: 20px;
+            padding: 28px 20px 60px;
         }
 
         .container {
-            max-width: 900px;
+            max-width: 980px;
             margin: 0 auto;
-            background: white;
-            border-radius: 20px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            background: var(--panel);
+            border-radius: 28px;
+            box-shadow: var(--shadow-lg);
             overflow: hidden;
+            border: 1px solid rgba(15, 23, 42, 0.06);
         }
 
         .header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 60px 40px;
+            background:
+                linear-gradient(120deg, rgba(15, 118, 110, 0.08) 0%, rgba(159, 90, 255, 0.12) 100%),
+                #ffffff;
+            color: var(--ink);
+            padding: 70px 50px 50px;
             text-align: center;
             position: relative;
             overflow: hidden;
@@ -41,12 +61,11 @@
         .header::before {
             content: '';
             position: absolute;
-            top: -50%;
-            right: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
-            animation: pulse 15s infinite;
+            inset: -40%;
+            background:
+                radial-gradient(circle, rgba(15, 118, 110, 0.15) 0%, transparent 65%),
+                radial-gradient(circle, rgba(159, 90, 255, 0.12) 0%, transparent 60%);
+            animation: pulse 18s ease-in-out infinite;
         }
 
         @keyframes pulse {
@@ -55,19 +74,21 @@
         }
 
         .header h1 {
-            font-size: 3em;
-            margin-bottom: 10px;
+            font-family: 'Newsreader', serif;
+            font-size: 2.9em;
+            margin-bottom: 8px;
             position: relative;
             z-index: 1;
-            font-weight: 800;
+            font-weight: 700;
+            letter-spacing: -0.02em;
         }
 
         .header .tagline {
-            font-size: 1.3em;
-            opacity: 0.95;
+            font-size: 1.15em;
+            color: var(--muted);
             position: relative;
             z-index: 1;
-            font-weight: 300;
+            font-weight: 400;
         }
 
         .shield-icon {
@@ -77,65 +98,80 @@
             animation: float 3s ease-in-out infinite;
         }
 
+        .logo-icon {
+            width: 110px;
+            height: 110px;
+            border-radius: 24px;
+            margin-bottom: 18px;
+            object-fit: cover;
+            display: inline-block;
+            box-shadow: 0 16px 32px rgba(11, 17, 23, 0.18);
+            animation: float 3s ease-in-out infinite;
+        }
+
         @keyframes float {
             0%, 100% { transform: translateY(0px); }
             50% { transform: translateY(-10px); }
         }
 
         .content {
-            padding: 50px 40px;
+            padding: 55px 48px 60px;
         }
 
         .hero-badges {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-            margin: 30px 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 14px;
+            margin: 26px 0 40px;
         }
 
         .badge {
-            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
-            color: white;
-            padding: 12px 24px;
-            border-radius: 30px;
+            background: var(--soft);
+            color: var(--ink);
+            padding: 14px 18px;
+            border-radius: 16px;
             font-weight: 600;
             font-size: 0.95em;
             display: flex;
             align-items: center;
+            justify-content: center;
             gap: 8px;
-            box-shadow: 0 4px 15px rgba(17, 153, 142, 0.3);
-            transition: transform 0.3s;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
         }
 
         .badge:hover {
             transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(11, 17, 23, 0.12);
         }
 
         .section {
-            margin-bottom: 45px;
+            margin-bottom: 48px;
         }
 
         .section h2 {
-            color: #667eea;
-            font-size: 2em;
-            margin-bottom: 20px;
+            color: var(--ink);
+            font-size: 1.8em;
+            margin-bottom: 18px;
             display: flex;
             align-items: center;
             gap: 12px;
+            font-family: 'Newsreader', serif;
+            letter-spacing: -0.01em;
         }
 
         .section h3 {
-            color: #764ba2;
-            font-size: 1.4em;
+            color: var(--accent);
+            font-size: 1.2em;
             margin-top: 25px;
-            margin-bottom: 15px;
+            margin-bottom: 14px;
+            letter-spacing: 0.01em;
         }
 
         .section p {
-            color: #555;
+            color: var(--muted);
             margin-bottom: 15px;
-            font-size: 1.05em;
+            font-size: 1.02em;
         }
 
         .feature-grid {
@@ -146,11 +182,12 @@
         }
 
         .feature-card {
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            background: #f6f8fb;
+            padding: 26px;
+            border-radius: 18px;
+            box-shadow: var(--shadow-md);
             transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid rgba(15, 23, 42, 0.05);
         }
 
         .feature-card:hover {
@@ -159,28 +196,29 @@
         }
 
         .feature-card .icon {
-            font-size: 2.5em;
-            margin-bottom: 15px;
+            font-size: 2em;
+            margin-bottom: 12px;
             display: block;
         }
 
         .feature-card h3 {
-            color: #2c3e50;
-            font-size: 1.2em;
+            color: var(--ink);
+            font-size: 1.1em;
             margin: 0 0 10px 0;
         }
 
         .feature-card p {
-            color: #666;
+            color: var(--muted);
             font-size: 0.95em;
             margin: 0;
         }
 
         .what-we-collect {
-            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            background: #fff4d6;
             padding: 30px;
-            border-radius: 15px;
+            border-radius: 20px;
             margin: 30px 0;
+            border: 1px solid rgba(245, 158, 11, 0.2);
         }
 
         .what-we-collect h3 {
@@ -203,10 +241,11 @@
         }
 
         .yes-list {
-            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            background: #e9f7f5;
             padding: 30px;
-            border-radius: 15px;
+            border-radius: 20px;
             margin: 30px 0;
+            border: 1px solid rgba(15, 118, 110, 0.18);
         }
 
         .yes-list h3 {
@@ -229,36 +268,49 @@
         }
 
         .contact-section {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: #0f172a;
             color: white;
-            padding: 40px;
-            border-radius: 15px;
+            padding: 42px;
+            border-radius: 22px;
             text-align: center;
-            margin-top: 50px;
+            margin-top: 55px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top left, rgba(15, 118, 110, 0.25), transparent 55%);
+            opacity: 0.9;
         }
 
         .contact-section h2 {
             color: white;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
+            position: relative;
         }
 
         .contact-section p {
-            color: white;
-            font-size: 1.1em;
+            color: rgba(255, 255, 255, 0.86);
+            font-size: 1.05em;
             margin-bottom: 10px;
+            position: relative;
         }
 
         .contact-btn {
             display: inline-block;
             background: white;
-            color: #667eea;
-            padding: 15px 40px;
-            border-radius: 30px;
+            color: #0f172a;
+            padding: 14px 34px;
+            border-radius: 999px;
             text-decoration: none;
             font-weight: 600;
             margin-top: 20px;
             transition: transform 0.3s, box-shadow 0.3s;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 12px 22px rgba(0, 0, 0, 0.25);
+            position: relative;
         }
 
         .contact-btn:hover {
@@ -268,24 +320,24 @@
 
         .last-updated {
             text-align: center;
-            color: #999;
+            color: #8a94a4;
             font-size: 0.9em;
-            margin-top: 40px;
-            padding-top: 30px;
-            border-top: 1px solid #e0e0e0;
+            margin-top: 45px;
+            padding-top: 28px;
+            border-top: 1px solid #e6e9ef;
         }
 
         @media (max-width: 768px) {
             .header {
-                padding: 40px 20px;
+                padding: 45px 22px 40px;
             }
 
             .header h1 {
-                font-size: 2em;
+                font-size: 2.2em;
             }
 
             .content {
-                padding: 30px 20px;
+                padding: 38px 22px 50px;
             }
 
             .feature-grid {
@@ -297,7 +349,7 @@
 <body>
     <div class="container">
         <div class="header">
-            <div class="shield-icon">🛡️</div>
+            <img class="logo-icon" src="logo/app_icon.jpeg" alt="Zynote app icon">
             <h1>Zynote Privacy Policy</h1>
             <p class="tagline">Privacy-First. Offline. Secure.</p>
         </div>
@@ -445,9 +497,9 @@
             <div class="contact-section">
                 <h2>💬 Contact Us</h2>
                 <p>If you have questions or concerns about this Privacy Policy:</p>
-                <p style="font-size: 1.2em; font-weight: 600; margin-top: 20px;">📧 Email: <span style="text-decoration: underline;">your-email@example.com</span></p>
+                <p style="font-size: 1.2em; font-weight: 600; margin-top: 20px;">📧 Email: <span style="text-decoration: underline;">yakstacksolution@gmail.com</span></p>
                 <p>📱 Or use the "Contact Us" option inside the app</p>
-                <a href="mailto:your-email@example.com" class="contact-btn">Get in Touch</a>
+                <a href="mailto:yakstacksolution@gmail.com" class="contact-btn">Get in Touch</a>
             </div>
 
             <div class="last-updated">
